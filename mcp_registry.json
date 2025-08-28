@@ -1,0 +1,5 @@
+{
+  "name": "yahoo_finance",
+  "provider": "opendeepsearch.mcp.yahoo_finance_mcp.provider.YahooFinanceMCP",
+  "description": "Fetches stock and financial data from Yahoo Finance"
+}
